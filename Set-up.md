@@ -9,6 +9,7 @@ Set up process:
 2. Running django project
   - activate myEnv
   - cd (path of project)
+  - pip install pandas
   - python manage.py runserver
 
 
